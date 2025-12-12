@@ -1,0 +1,31 @@
+# Gemini Live PC Assistant - Dependencies
+
+# Core Gemini API
+google-genai
+
+# Environment
+python-dotenv
+
+# Audio/Video capture (already installed)
+opencv-python
+pyaudio
+Pillow
+mss
+
+# System control tools (optional but recommended)
+pycaw                      # Volume control
+screen-brightness-control  # Brightness control
+psutil                     # System info
+
+# Window management (optional but recommended)
+pywin32                    # Window manipulation
+
+# Input control (optional but recommended)
+pynput                     # Keyboard/mouse control
+
+# Clipboard (optional - has PowerShell fallback)
+pyperclip                  # Clipboard operations
+
+# Notifications (optional - has PowerShell fallback)
+plyer                      # Cross-platform notifications
+# win10toast              # Alternative Windows notifications (optional)
