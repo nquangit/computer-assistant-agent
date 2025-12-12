@@ -1,31 +1,39 @@
-# Gemini Live PC Assistant - Dependencies
-
-# Core Gemini API
-google-genai
-
-# Environment
-python-dotenv
-
-# Audio/Video capture (already installed)
-opencv-python
-pyaudio
-Pillow
-mss
-
-# System control tools (optional but recommended)
-pycaw                      # Volume control
-screen-brightness-control  # Brightness control
-psutil                     # System info
-
-# Window management (optional but recommended)
-pywin32                    # Window manipulation
-
-# Input control (optional but recommended)
-pynput                     # Keyboard/mouse control
-
-# Clipboard (optional - has PowerShell fallback)
-pyperclip                  # Clipboard operations
-
-# Notifications (optional - has PowerShell fallback)
-plyer                      # Cross-platform notifications
-# win10toast              # Alternative Windows notifications (optional)
+annotated-types==0.7.0
+anyio==4.12.0
+cachetools==6.2.2
+certifi==2025.11.12
+charset-normalizer==3.4.4
+comtypes==1.4.13
+google-auth==2.43.0
+google-genai==1.53.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+idna==3.11
+mss==10.1.0
+numpy==2.2.6
+opencv-python==4.12.0.88
+pillow==12.0.0
+plyer==2.1.0
+psutil==7.1.3
+pyasn1==0.6.1
+pyasn1_modules==0.4.2
+PyAudio==0.2.14
+pycaw==20251023
+pydantic==2.12.5
+pydantic_core==2.41.5
+pynput==1.8.1
+pyperclip==1.11.0
+pypiwin32==223
+python-dotenv==1.2.1
+pywin32==311
+requests==2.32.5
+rsa==4.9.1
+screen_brightness_control==0.24.3
+six==1.17.0
+tenacity==9.1.2
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+urllib3==2.6.0
+websockets==15.0.1
+WMI==1.5.1
